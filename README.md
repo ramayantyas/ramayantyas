@@ -1,22 +1,17 @@
 <h1 align="center">Hi, I'm Ramayantyas</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Backend+Developer;REST+APIs+for+mobile+apps;PHP+(Yii2)+%2B+PostgreSQL;Flutter+apps+for+Android+%26+iOS" alt="Backend Developer, REST APIs for mobile apps, PHP (Yii2) + PostgreSQL, Flutter apps for Android and iOS" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Backend+Developer;REST+APIs+for+mobile+apps;PHP+%2B+PostgreSQL;Flutter+apps+for+Android+%26+iOS" alt="Backend Developer, REST APIs for mobile apps, PHP + PostgreSQL, Flutter apps for Android and iOS" />
 </p>
 
 Backend developer building and maintaining **REST APIs for mobile apps** and internal business systems.
-Day to day I work with **PHP (Yii2)** and **PostgreSQL**: designing endpoints, fixing production issues, and keeping legacy code reliable.
+Day to day I work with **PHP** and **PostgreSQL**: designing endpoints, fixing production issues, and keeping legacy code reliable.
 I also build cross-platform mobile apps with **Flutter** for **Android and iOS**.
-
-### Currently building
-
-**PMIS Mobile** and **PMIS BM**: Flutter apps for **Android and iOS**, used by property residents and building-management staff, together with the REST APIs behind them.
 
 ### Tech stack
 
 **Backend**<br>
 <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-<img src="https://img.shields.io/badge/Yii2-40B3D8?style=flat-square&logoColor=white" alt="Yii2" />
 <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
