@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/ramayantyass"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://ramayantyas.github.io/website-personal/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://drive.google.com/file/d/1Ikk0exRFJp0LiW1t7ZuTJypi8hs9J0LA/view"><img src="https://img.shields.io/badge/Resume-4C1D95?style=flat-square&logo=googledrive&logoColor=white" alt="Resume" /></a>
+  <a href="https://drive.google.com/file/d/1CSQWMb8S57BL7m6NFT23Nau85YqW1PWq/view"><img src="https://img.shields.io/badge/Resume-4C1D95?style=flat-square&logo=googledrive&logoColor=white" alt="Resume" /></a>
 </p>
 
 Backend developer building and maintaining **REST APIs for mobile apps** and internal business systems.
