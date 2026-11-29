@@ -1,7 +1,11 @@
+<p align="center">
+  <img src="https://github.com/raysvarga.png?size=320" width="160" alt="Ramayantyas" />
+</p>
+
 <h1 align="center">Hi, I'm Ramayantyas</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Backend+Developer;REST+APIs+for+mobile+apps;PHP+%2B+PostgreSQL;Flutter+apps+for+Android+%26+iOS" alt="Backend Developer, REST APIs for mobile apps, PHP + PostgreSQL, Flutter apps for Android and iOS" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Backend+Developer;REST+APIs+for+mobile+apps;PHP+%2B+PostgreSQL;Flutter+apps+for+Android+%26+iOS" alt="Backend Developer, REST APIs for mobile apps, PHP + PostgreSQL, Flutter apps for Android and iOS" />
 </p>
 
 Backend developer building and maintaining **REST APIs for mobile apps** and internal business systems.
